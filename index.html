@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
+    <title>SunRain | Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">
+            <span>☀️🌧️</span> SunRain
+        </a>
+
+        <span class="header-label">PREVISÃO DO TEMPO</span>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section">
+            <h1>Como está o tempo?</h1>
+            <p>Descubra a previsão do tempo da sua cidade.</p>
+
+            
+<form id="search-form" class="search-box">
+    <span>⌕</span>
+
+    <input
+        type="text"
+        id="city-input"
+        placeholder="Digite uma cidade..."
+        autocomplete="off"
+        required
+    >
+
+    <button type="submit" id="search-button">
+        Buscar
+    </button>
+
+    <div id="suggestions" class="suggestions hidden"></div>
+</form>
+
+<p id="message" class="message"></p>
+
+        </section>
+
+        <section id="weather-content" class="weather-content hidden">
+
+            <div class="current-weather">
+                <div class="current-info">
+                    <span class="location-label">CLIMA ATUAL</span>
+                    <h2 id="city-name">Cidade</h2>
+                    <p id="current-date">Data</p>
+
+                    <div class="temperature">
+                        <span id="temperature">--°</span>
+                        <span id="weather-icon">☀️</span>
+                    </div>
+
+                    <h3 id="weather-description">Carregando...</h3>
+                    <p id="feels-like">Sensação térmica: --°</p>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail-card">
+                        <span>💧</span>
+                        <div>
+                            <small>Umidade</small>
+                            <strong id="humidity">--%</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>💨</span>
+                        <div>
+                            <small>Vento</small>
+                            <strong id="wind">-- km/h</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>🌧️</span>
+                        <div>
+                            <small>Precipitação</small>
+                            <strong id="precipitation">-- mm</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>🌡️</span>
+                        <div>
+                            <small>Temperatura</small>
+                            <strong id="current-range">--°</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="forecast-section">
+                <div class="section-heading">
+                    <h2>Próximas horas</h2>
+                    <span>Previsão horária</span>
+                </div>
+
+                <div id="hourly-forecast" class="hourly-grid"></div>
+            </section>
+
+            <section class="forecast-section">
+                <div class="section-heading">
+                    <h2>Próximos 7 dias</h2>
+                    <span>Previsão semanal</span>
+                </div>
+
+                <div id="daily-forecast" class="daily-list"></div>
+            </section>
+
+            <section class="sun-section">
+                <div class="sun-card">
+                    <span>🌅 Nascer do sol</span>
+                    <strong id="sunrise">--:--</strong>
+                </div>
+
+                <div class="sun-card">
+                    <span>🌇 Pôr do sol</span>
+                    <strong id="sunset">--:--</strong>
+                </div>
+            </section>
+
+        </section>
+
+        <section id="empty-state" class="empty-state">
+            <span>🌤️</span>
+            <h2>Seu clima começa aqui!</h2>
+            <p>Pesquise uma cidade para visualizar as informações meteorológicas.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SunRain © 2026 · Dados meteorológicos por Open-Meteo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
